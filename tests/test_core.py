@@ -35,3 +35,13 @@ def test_non_object_rows_are_rejected():
 
 def test_empty_input():
     assert core.analyze([]) == []
+
+
+def test_repository_sample_data_matches_customer_order_contract():
+    import json
+    from pathlib import Path
+
+    sample_path = Path(__file__).parents[1] / "data" / "sample.json"
+    rows = json.loads(sample_path.read_text(encoding="utf-8"))
+    assert not core.validate_records(rows)
+    assert all("amount" in row and "order_value" not in row for row in rows)
