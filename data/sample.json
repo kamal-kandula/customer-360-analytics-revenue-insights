@@ -1,0 +1,16 @@
+[
+  {
+    "customer_id": "c-001",
+    "order_id": "o-001",
+    "order_date": "2026-01-01",
+    "order_value": 120,
+    "support_contacts": 0
+  },
+  {
+    "customer_id": "c-001",
+    "order_id": "o-002",
+    "order_date": "2026-02-01",
+    "order_value": 80,
+    "support_contacts": 1
+  }
+]
